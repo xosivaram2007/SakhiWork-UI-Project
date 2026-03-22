@@ -57,7 +57,6 @@ http://localhost:5500
 
 ## 🌐 Live Demo
 
-(After hosting on GitHub Pages, add your link here)
 
 ```
 https://github.com/xosivaram2007/SakhiWork-UI-Project
